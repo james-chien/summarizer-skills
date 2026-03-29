@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summarizer"
+  short_description: "Produce faithful JSON summaries"
+  default_prompt: "Use $summarizer to turn the provided source text into the required JSON summary format."
